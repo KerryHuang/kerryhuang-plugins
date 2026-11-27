@@ -1,5 +1,9 @@
 # KerryHuang Claude Code Plugin Marketplace
 
+> [!IMPORTANT]
+> **本 repo 已封存，不再更新。** 後續的外掛都移到 [plugharbor](https://github.com/KerryHuang/plugharbor)，Claude Code、Codex、pi、agy 共用。
+> 已安裝的外掛仍可使用，新安裝請改用 plugharbor。
+
 一個給 Claude Code 用的多外掛 marketplace，收斂日常開發從需求到出版的共通做法：
 上游 SDLC、跨語言工作流、.NET 後端、Vue 前端、SQL Server、UI/UX、Avalonia 桌面。
 
